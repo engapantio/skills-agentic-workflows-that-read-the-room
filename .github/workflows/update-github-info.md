@@ -6,11 +6,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  issues: read
+  pull-requests: read
 strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-4.1
+model: gpt-5.6-luna
 network:
   allowed:
     - github.blog
