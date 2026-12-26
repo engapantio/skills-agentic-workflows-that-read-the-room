@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   github:
     mode: gh-proxy
@@ -42,8 +43,11 @@ Maintain `site/content/github-info.md` for Mona's website.
 
 - Use the `web-fetch` tool to fetch and review https://github.blog/latest/.
 - Use the `web-fetch` tool to fetch and review https://github.blog/changelog/.
-- Use only official GitHub Blog and GitHub Changelog sources to identify concise, practical updates relevant to Mona's editorial angle.
-- Cite or mention the source in the updated content when a change comes from the GitHub Blog or GitHub Changelog.
+- Use the `web-fetch` tool to fetch and review https://awesome-copilot.github.com/workflows/.
+- Add Awesome Copilot workflows to the sources:
+  - https://awesome-copilot.github.com/workflows/
+- Use official GitHub Blog and GitHub Changelog sources, plus Awesome Copilot workflows, to identify concise, practical updates relevant to Mona's editorial angle.
+- Cite or mention the source in the updated content when a change comes from the GitHub Blog, GitHub Changelog, or Awesome Copilot workflows.
 
 ## Update
 
