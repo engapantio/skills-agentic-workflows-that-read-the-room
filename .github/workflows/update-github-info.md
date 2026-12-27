@@ -12,7 +12,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-  model: auto
+model-routing: false
 network:
   allowed:
     - github.blog
