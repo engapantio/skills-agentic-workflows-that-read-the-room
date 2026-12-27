@@ -12,6 +12,11 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+  model: auto- Commit all changed files, including the agentic workflow markdown
+    and the updated compiled .lock.yml file.
+    - Push the latest commits to the existing `create-mona-updater` branch.
+    - Open a pull request into main if one does not already exist.
+    - Use the pull request title "Update Mona website updater workflow".
 network:
   allowed:
     - github.blog
