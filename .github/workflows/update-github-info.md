@@ -12,7 +12,6 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-  model: fusion
 model-routing: false
 network:
   allowed:
