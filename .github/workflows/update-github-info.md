@@ -12,6 +12,8 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+  model: fusion
+  args: ["--fusion-tier", "standard"]
 model-routing: false
 network:
   allowed:
