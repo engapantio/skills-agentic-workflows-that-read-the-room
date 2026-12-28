@@ -11,7 +11,7 @@ permissions:
 strict: true
 engine:
   id: copilot
-  copilot-sdk: true
+  model-catalog: false
 model-routing: false
 network:
   allowed:
