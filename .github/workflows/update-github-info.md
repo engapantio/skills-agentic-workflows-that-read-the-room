@@ -12,7 +12,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: router/balanced
+model-routing: false
 network:
   allowed:
     - github.blog
